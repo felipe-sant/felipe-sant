@@ -14,7 +14,7 @@ Aqui você encontrará meus **principais projetos**, estudos e experimentos, al�
 
 ### FATEC
 
-> **Em andamento — 5º semestre**
+> **Em andamento — 6º semestre**
 
 Curso superior **tecnólogo em Desenvolvimento de Software Multiplataforma**, com foco em **TypeScript**, **React**, **bancos de dados SQL e NoSQL**, **integração e consumo de APIs**, **programação orientada a objetos**, **boas práticas de organização de código** e **testes**. A formação inclui o desenvolvimento de projetos acadêmicos e parcerias com empresas, utilizando a metodologia ágil **SCRUM**.
 
